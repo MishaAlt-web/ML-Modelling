@@ -26,35 +26,53 @@
 
 ## Результаты тестирования предобученной модели с корректными и негативными ответами
 **Роза**
-![Изображение козы](https://roseline.ru/img/work/nomencl/1316.jpeg)
+
+![Роза](https://roseline.ru/img/work/nomencl/1316.jpeg)
+
+![Результаты работы модели](Images/Роза.JPG)
+
 **Фиалка**
-![Изображение козы](https://foni.papik.pro/uploads/posts/2024-10/foni-papik-pro-0kml-p-kartinki-tsvetok-fialka-na-prozrachnom-fon-5.png)
+
+![Фиалка](https://foni.papik.pro/uploads/posts/2024-10/foni-papik-pro-0kml-p-kartinki-tsvetok-fialka-na-prozrachnom-fon-5.png)
+
+![Результаты работы модели](Images/Фиалка.JPG)
+
 **Гвоздика**
-![Изображение козы](https://flowers-nadym.ru/assets/cache_image/products/771/2_1000x0_94b.jpg)
+
+![Гвоздика](https://flowers-nadym.ru/assets/cache_image/products/771/2_1000x0_94b.jpg)
+
+![Результаты работы модели](Images/Гвоздика.JPG)
+
 **Ирис**
-![Изображение козы](https://thumbs.dreamstime.com/b/%D0%BE%D0%B4%D0%B8%D0%BD%D0%BE%D1%87%D0%BD%D1%8B%D0%B9-%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9-%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%BA-%D0%B8%D1%80%D0%B8%D1%81%D0%B0-%D1%81-%D0%B3%D0%BE%D1%84%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC%D0%B8-%D0%BB%D0%B5%D0%BF%D0%B5%D1%81%D1%82%D0%BA%D0%B0%D0%BC%D0%B8-485420540.jpg?w=768)
 
-![Изображение козы](https://thumbs.dreamstime.com/b/%D0%BE%D0%B4%D0%B8%D0%BD-%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%BA-%D0%BD%D0%B0-%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D0%BE%D0%BC-%D1%84%D0%BE%D0%BD%D0%B5-iris-%D0%B2%D0%B5%D1%81%D0%BD%D0%B0-211146683.jpg?w=576)
+![Ирис](https://thumbs.dreamstime.com/b/%D0%BE%D0%B4%D0%B8%D0%BD%D0%BE%D1%87%D0%BD%D1%8B%D0%B9-%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9-%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%BA-%D0%B8%D1%80%D0%B8%D1%81%D0%B0-%D1%81-%D0%B3%D0%BE%D1%84%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC%D0%B8-%D0%BB%D0%B5%D0%BF%D0%B5%D1%81%D1%82%D0%BA%D0%B0%D0%BC%D0%B8-485420540.jpg?w=768)
+
+![Результаты работы модели](Images/Ирис.JPG)
+
 **Хризантема**
-![Изображение козы](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRAE_93ePChfgfK907RJRYequts1_z5KESALWQfy25WA&s)
 
-![Изображение козы](https://xn----7sbbobg3c8a6fva.xn--p1ai/images/cms/data/Zvetochki/hrizantema/hrizantema_2026/03681_hrizantema_mul_tiflora_dzhi-dzhi_oranzh_001.jpg)
+![Хризантема](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRAE_93ePChfgfK907RJRYequts1_z5KESALWQfy25WA&s)
+
+![Результаты работы модели](Images/Хризантема.JPG)
 
 **Лилия**
-![Изображение козы](https://media.istockphoto.com/id/1189927552/ru/%D1%84%D0%BE%D1%82%D0%BE/%D0%BB%D0%B8%D0%BB%D0%B8-%D0%BE%D0%B4%D0%B8%D0%BD-%D1%80%D0%BE%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9-%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%BA-%D1%81-%D1%82%D1%8B%D1%87%D0%B8%D0%BD%D0%BA%D0%B0%D0%BC%D0%B8-%D0%BB%D0%B8%D1%81%D1%82%D1%8C%D1%8F%D0%BC%D0%B8-%D0%B8-%D1%81%D1%82%D0%B5%D0%B1%D0%BB%D0%B5%D0%BC-%D0%B8%D0%B7%D0%BE%D0%BB%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D1%8B-%D0%BD%D0%B0-%D0%B1%D0%B5%D0%BB%D0%BE%D0%BC-%D1%84%D0%BE%D0%BD%D0%B5-%D1%81-%D0%BE%D1%82%D1%81%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC.jpg?s=2048x2048&w=is&k=20&c=UTgczi43fMtGIVS9RQwHlzg4UB4T77VDKaNtqW0VCxA=)
 
-![Изображение козы](https://media.istockphoto.com/id/1161214055/ru/%D1%84%D0%BE%D1%82%D0%BE/%D0%BE%D0%B4%D0%BD%D0%B0-%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F-%D0%BB%D0%B8%D0%BB%D0%B8%D1%8F.jpg?s=2048x2048&w=is&k=20&c=QoKM5mduiQd1Ez-MfFS5gXzRYnXL3S1HUr4ia_jkfFI=)
+![Лилия](https://media.istockphoto.com/id/1189927552/ru/%D1%84%D0%BE%D1%82%D0%BE/%D0%BB%D0%B8%D0%BB%D0%B8-%D0%BE%D0%B4%D0%B8%D0%BD-%D1%80%D0%BE%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9-%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%BA-%D1%81-%D1%82%D1%8B%D1%87%D0%B8%D0%BD%D0%BA%D0%B0%D0%BC%D0%B8-%D0%BB%D0%B8%D1%81%D1%82%D1%8C%D1%8F%D0%BC%D0%B8-%D0%B8-%D1%81%D1%82%D0%B5%D0%B1%D0%BB%D0%B5%D0%BC-%D0%B8%D0%B7%D0%BE%D0%BB%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D1%8B-%D0%BD%D0%B0-%D0%B1%D0%B5%D0%BB%D0%BE%D0%BC-%D1%84%D0%BE%D0%BD%D0%B5-%D1%81-%D0%BE%D1%82%D1%81%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC.jpg?s=2048x2048&w=is&k=20&c=UTgczi43fMtGIVS9RQwHlzg4UB4T77VDKaNtqW0VCxA=)
+
+![Результаты работы модели](Images/Лилия.JPG)
 
 **Сирень**
-![Изображение козы](https://s3.sadurala.com/sadurala/images/%D0%A1%D0%B8%D1%80%D0%B5%D0%BD%D1%8C-%D0%94%D0%B6%D0%B5%D0%B2%D0%B5%D1%85%D0%B0%D1%80%D0%BB%D0%B0%D0%BB-%D0%9D%D0%B5%D1%80%D1%83.jpg)
 
-![Изображение козы](https://aogarden.ru/upload/resize_cache/webp/upload/medialibrary/8bd/2qrhdja2jgi3j3jwf2yya2ddl8gol2t3.webp)
+![Сирень](https://s3.sadurala.com/sadurala/images/%D0%A1%D0%B8%D1%80%D0%B5%D0%BD%D1%8C-%D0%94%D0%B6%D0%B5%D0%B2%D0%B5%D1%85%D0%B0%D1%80%D0%BB%D0%B0%D0%BB-%D0%9D%D0%B5%D1%80%D1%83.jpg)
+
+![Результаты работы модели](Images/Сирень.JPG)
 
 **Каранфил**
-![Изображение козы](https://i.pinimg.com/originals/63/dd/7b/63dd7b71de208f4cd2b53143a6d47a7e.jpg)
 
-![Изображение козы](https://i.pinimg.com/736x/0c/a1/2e/0ca12ea774fca870afe7d1ca960bfbf4.jpg)
+![Каранфил](https://i.pinimg.com/originals/63/dd/7b/63dd7b71de208f4cd2b53143a6d47a7e.jpg)
+
+![Результаты работы модели](Images/Каранфил.JPG)
 **Нарцисс**
-![Изображение козы](https://img.goodfon.ru/wallpaper/big/8/3a/narciss-makro-vesna.webp)
+![Нарцисс](https://img.goodfon.ru/wallpaper/big/8/3a/narciss-makro-vesna.webp)
 
-![Изображение козы](https://media.istockphoto.com/id/2018392274/ru/фото/желтые-нарциссы-на-клумбе-весной-в-солнечную-погоду.jpg?s=612x612&w=0&k=20&c=4ADBsYFrhjN6ol_RUW8xS-wpaobxnJjMOTDclVNbzY8=)
+![Результаты работы модели](Images/Нарцисс.JPG)
